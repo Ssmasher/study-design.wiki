@@ -1,5 +1,5 @@
 Welcome to the study-design wiki!
 
-project
+## project
 
 *[[clone-kakao|clone-kakao]] 
